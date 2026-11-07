@@ -1,4 +1,4 @@
-# 🛡️ PhantomGrid: World Model-Driven Predictive Cyber Defense System
+# ️ PhantomGrid: World Model-Driven Predictive Cyber Defense System
 > **Problem Statement ID:** 26153 | **Organization:** National Technical Research Organisation (NTRO)  
 > **Theme:** Blockchain & Cybersecurity | **Category:** Software  
 
@@ -6,7 +6,7 @@ PhantomGrid is an open-source, air-gapped predictive cyber defense platform that
 
 ---
 
-## 🚀 Key Capabilities
+## Key Capabilities
 - **Dual-Level Telemetry Ingestion:** Ingests flow-level aggregated statistics (NetFlow/IPFIX) and packet-level dynamics (PCAP flags, TTL variance, IAT distributions).
 - **World Model State Transition Engine:** Learned temporal state transitions using sequence models to simulate future network states.
 - **$K$-Step Forward Rollout:** Forecasts continuous infiltration probability timelines up to 25 seconds in advance.
@@ -16,7 +16,7 @@ PhantomGrid is an open-source, air-gapped predictive cyber defense platform that
 
 ---
 
-## 📊 Benchmark Evaluation (CIC-IDS-2018)
+## Benchmark Evaluation (CIC-IDS-2018)
 
 | Metric | Logistic Regression (Baseline) | PhantomGrid World Model |
 | :--- | :--- | :--- |
@@ -24,12 +24,12 @@ PhantomGrid is an open-source, air-gapped predictive cyber defense platform that
 | **F1-Score** | 0.9891 | 0.9701 |
 | **Detection Paradigm** | Reactive (Post-Event Snapshot) | **Predictive ($K$-Step Rollout)** |
 | **Pre-Compromise Lead Time** | **0.0s** (Reactive) | **25.0s (Ahead)** |
-| **MITRE Stage Mapping** | ❌ No | **✅ Yes** |
-| **Explainability (XAI)** | ❌ No | **✅ Yes** |
+| **MITRE Stage Mapping** |  No | ** Yes** |
+| **Explainability (XAI)** |  No | ** Yes** |
 
 ---
 
-## 🛠️ Quick Start (Offline Deployment)
+## ️ Quick Start (Offline Deployment)
 
 ### 1. Prerequisites & Virtual Environment
 ```bash
