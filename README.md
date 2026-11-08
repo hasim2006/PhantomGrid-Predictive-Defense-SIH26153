@@ -41,3 +41,24 @@ venv\Scripts\activate
 # Linux/macOS:
 source venv/bin/activate
 pip install -r requirements.txt
+```
+
+### 2. Launch Local Dashboard
+```bash
+streamlit run app.py
+```
+
+---
+
+## 👥 Core Contributors & Project Team
+
+| # | Contributor | Role & Responsibilities |
+| :---: | :--- | :--- |
+| **1** | [**Mohammad Hasim**](https://github.com/hasim2006) | System Architecture, World Model State Transition Engine, Temporal Rollout Engine, Docker Integration |
+| **2** | [**Vaishnavi C M**](https://github.com/VaishnaviCM-16) | Threat Intelligence Ingestion, MITRE ATT&CK Progression Mapping, Network Feature Attribution & Benchmark Analysis |
+
+---
+
+## License
+
+This project is licensed under the MIT License.
