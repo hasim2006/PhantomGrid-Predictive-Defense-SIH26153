@@ -50,7 +50,7 @@ streamlit run app.py
 
 ---
 
-## 👥 Core Contributors & Project Team
+##  Core Contributors & Project Team
 
 | # | Contributor | Role & Responsibilities |
 | :---: | :--- | :--- |
