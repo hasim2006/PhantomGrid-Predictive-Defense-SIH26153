@@ -1,4 +1,4 @@
-# ️ PhantomGrid: World Model-Driven Predictive Cyber Defense System
+# PhantomGrid: World Model-Driven Predictive Cyber Defense System
 > **Problem Statement ID:** 26153 | **Organization:** National Technical Research Organisation (NTRO)  
 > **Theme:** Blockchain & Cybersecurity | **Category:** Software  
 
@@ -24,16 +24,16 @@ PhantomGrid is an open-source, air-gapped predictive cyber defense platform that
 | **F1-Score** | 0.9891 | 0.9701 |
 | **Detection Paradigm** | Reactive (Post-Event Snapshot) | **Predictive ($K$-Step Rollout)** |
 | **Pre-Compromise Lead Time** | **0.0s** (Reactive) | **25.0s (Ahead)** |
-| **MITRE Stage Mapping** |  No | ** Yes** |
-| **Explainability (XAI)** |  No | ** Yes** |
+| **MITRE Stage Mapping** | No | **Yes** |
+| **Explainability (XAI)** | No | **Yes (Input Saliency)** |
 
 ---
 
-## ️ Quick Start (Offline Deployment)
+## Quick Start (Offline Deployment)
 
 ### 1. Prerequisites & Virtual Environment
 ```bash
-git clone [https://github.com/hasim2006/PhantomGrid-Predictive-Defense-SIH26153.git](https://github.com/hasim2006/PhantomGrid-Predictive-Defense-SIH26153.git)
+git clone https://github.com/hasim2006/PhantomGrid-Predictive-Defense-SIH26153.git
 cd PhantomGrid-Predictive-Defense-SIH26153
 python -m venv venv
 # Windows:
@@ -43,14 +43,15 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-### 2. Launch Local Dashboard
+### 2. Verify & Launch Local Dashboard
 ```bash
+pytest -v
 streamlit run app.py
 ```
 
 ---
 
-##  Core Contributors & Project Team
+## Core Contributors & Project Team
 
 | # | Contributor | Role & Responsibilities |
 | :---: | :--- | :--- |
